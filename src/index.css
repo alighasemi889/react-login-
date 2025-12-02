@@ -1,0 +1,60 @@
+body{
+     height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.book__image {
+  width: 100%;
+  aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.translate-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 10px 15px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.translate-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(90deg, #2575fc, #6a11cb);
+}
+
+.card__contents {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn {
+  background-color: azure;
+  width: 100px;
+  height: 100px;
+  border-radius: 1rem;
+  padding: 10px;
+  margin: 1px;
+}
+
+.btn-active {
+  background: teal;
+  border-radius: 10%;
+}
+
+.btn-deactive {
+  background: red;
+  opacity: 10%;
+}
